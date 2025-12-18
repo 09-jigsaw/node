@@ -37,7 +37,23 @@ Base is a secure, low-cost, developer-friendly Ethereum L2 built on Optimism's [
    # For testnet with a specific client:
    NETWORK_ENV=.env.sepolia CLIENT=reth docker compose up --build
    ```
+> Tip: `.env.mainnet` is the default. Use `NETWORK_ENV` only when switching networks.
 
+Examples:
+
+```bash
+# Mainnet (default)
+docker compose up --build
+
+# Sepolia
+NETWORK_ENV=.env.sepolia docker compose up --build
+
+# Mainnet with a specific execution client
+CLIENT=reth docker compose up --build
+
+# Sepolia with a specific execution client
+NETWORK_ENV=.env.sepolia CLIENT=reth docker compose up --build
+  ```
 ### Supported Clients
 
 - `reth` (default)
